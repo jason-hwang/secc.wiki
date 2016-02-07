@@ -11,3 +11,7 @@ Icecream was created by SUSE based on distcc.
 Like distcc, Icecream takes compile jobs from a build and distributes it among remote machines allowing a parallel build.
 But unlike distcc, Icecream uses a central server that dynamically schedules the compile jobs to the fastest free server. 
 This advantage pays off mostly for shared computers, if you're the only user on x machines, you have full control over them.
+
+출처
+https://ko.wikipedia.org/wiki/%EC%88%98%EC%84%B8_%EB%A6%AC%EB%88%85%EC%8A%A4
+https://github.com/icecc/icecream
